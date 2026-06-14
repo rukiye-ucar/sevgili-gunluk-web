@@ -54,96 +54,11 @@ Bu platform, yazma alışkanlığı kazanmak isteyen kullanıcıları oyunlaşt�
 *   **Multer** - Profil resmi ve günlük görselleri için dosya yükleme yönetimi.
 *   **Sitemap** - SEO uyumlu site haritası üreticisi.
 
----
 
-## 📂 Proje Klasör Yapısı
+## 🌐 Buradan İnceleyebilrisiniz 
+Projeyi doğrudan incelemek ve kullanmak için canlı yayındaki web sitemizi ziyaret edebilirsiniz:
 
-```text
-blog-gun/
-├── client/                 # React Frontend Uygulaması
-│   ├── public/             # Statik dosyalar (index.html, logolar)
-│   ├── src/
-│   │   ├── components/     # Arayüz bileşenleri (AdminPanel, CreatePost, Profile vb.)
-│   │   ├── context/        # Global durum yönetimleri (Auth vb.)
-│   │   ├── utils/          # Yardımcı yardımcı fonksiyonlar
-│   │   ├── App.js          # Ana yönlendirmeler ve sayfa düzeni
-│   │   └── index.js        # React başlangıç noktası
-│   └── package.json
-│
-├── server/                 # Node.js/Express Backend Uygulaması
-│   ├── middleware/         # Kimlik doğrulama ve yetkilendirme katmanları
-│   ├── models/             # Mongoose Veritabanı Şemaları (User, Post, Challenge vb.)
-│   ├── routes/             # API Uç Noktaları (auth, posts, comments, admin vb.)
-│   ├── utils/              # Sunucu tarafı yardımcı araçlar
-│   ├── server.js           # Express sunucu yapılandırması ve MongoDB bağlantısı
-│   └── package.json
-│
-└── uploads/                # Kullanıcılar tarafından yüklenen görsellerin depolandığı klasör
-```
-
----
-
-## ⚙️ Kurulum ve Çalıştırma
-
-Projeyi yerel bilgisayarınızda çalıştırmak için aşağıdaki adımları takip edebilirsiniz.
-
-### 📋 Ön Gereksinimler
-*   Bilgisayarınızda **Node.js** (v16 veya üzeri) kurulu olmalıdır.
-*   Çalışır durumda bir **MongoDB** veritabanına (yerel veya MongoDB Atlas) erişiminiz olmalıdır.
-
-### 1. Depoyu Klonlayın
-```bash
-git clone https://github.com/kullanici-adiniz/sevgili-gunluk.git
-cd sevgili-gunluk
-```
-
-### 2. Backend Kurulumu ve Yapılandırması
-`server` klasörüne gidin ve gerekli bağımlılıkları yükleyin:
-```bash
-cd server
-npm install
-```
-
-`server` klasörü içerisinde bir `.env` dosyası oluşturun ve aşağıdaki değişkenleri kendi veritabanı ve JWT anahtarlarınızla doldurun:
-```env
-PORT=5502
-MONGO_URI=mongodb+srv://<kullanici>:<sifre>@cluster.mongodb.net/sevgili-gunluk
-JWT_SECRET=super_gizli_jwt_anahtari_buraya_yazilacak
-```
-
-Backend sunucusunu başlatın:
-*   **Geliştirme modunda (Nodemon ile):**
-    ```bash
-    npm run dev
-    ```
-*   **Üretim modunda:**
-    ```bash
-    npm start
-    ```
-
-### 3. Frontend Kurulumu ve Yapılandırması
-Yeni bir terminal açın, `client` klasörüne gidin ve bağımlılıkları yükleyin:
-```bash
-cd client
-npm install
-```
-
-`client` klasöründe yer alan `.env.development` veya `.env.production` dosyalarındaki API adresini kontrol edin:
-```env
-REACT_APP_API_URL=http://localhost:5502/api
-```
-
-React uygulamasını başlatın:
-```bash
-npm start
-```
-Uygulama tarayıcınızda otomatik olarak `http://localhost:3000` adresinde açılacaktır.
-
----
-
-## 🔒 Lisans
-
-Bu proje **MIT Lisansı** altında lisanslanmıştır. Detaylar için `LICENSE` dosyasına göz atabilirsiniz.
+👉 **[sevgiligunluk.tr](https://sevgiligunluk.tr/)**
 
 ---
 
